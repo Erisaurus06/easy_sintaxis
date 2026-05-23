@@ -1,0 +1,6 @@
+{
+  "name": "DevDict",
+  "description": "Diccionario de referencia rápida y ejercicios prácticos de programación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
